@@ -1,0 +1,48 @@
+{
+  "AUTO_JOIN": {
+    "ENABLE": true,
+    "MIN_GEN": 10000000,
+    "MAX_GEN": 100000000000,
+    "EXCLUDE": {},
+    "INCLUDE": {},
+    "SOUND": "9102180728",
+    "RETRY_CONFIG": {
+      "1B+": 30,
+      "200M+": 30,
+      "50M+": 30,
+      "10M+": 10,
+      "1M+": 10
+    }
+  },
+  "ESP": {
+    "ENABLE": true,
+    "MIN_GEN": 10000000,
+    "RARITY": [
+      "OG",
+      "Secret",
+      "Admin",
+      "Taco",
+      "Brainrot God"
+    ],
+    "EXCLUDE": {},
+    "INCLUDE": {}
+  },
+  "LAG": {
+    "ENABLE": true,
+    "ANTILAG": true,
+    "KEYBIND": "F"
+  },
+  "KICK": {
+    "ENABLE": true,
+    "KEY_KICK": "T"
+  },
+  "MISC": {
+    "ANDAR_HUB": true,
+    "INF_JUMP": true,
+    "USE_INVISIBLE_WALL": true,
+    "USE_JOINER_UI": true,
+    "ADMIN_HUB": true,
+    "ANTI_RAGDOLL": false,
+    "DESYNC": true
+  }
+}
